@@ -2,6 +2,12 @@
 
 FieldFleet Coordinator is a C++17 library for coordinating a civilian land survey on a synthetic grid. It assigns each eligible cell to a simulated drone, redistributes unfinished work after a crash, and reports separation between sampled active drones. In the bundled example, drone 1 completes task 1 and then crashes. Drone 0 takes over task 4, and the fleet still accounts for all six tasks.
 
+Watch the coordinator move tasks 1, 4, and 7 from drone 1 to drone 0 and report the fleet's sampled separation.
+
+![Animated 3D replay of the seed-42 FieldFleet survey: drone 1 fails at 10 seconds, drone 0 takes over three tasks, and both survivors land at 33 seconds with nine of nine cells surveyed.](https://raw.githubusercontent.com/SungHyunC/fieldfleet-scenarios/a0c29b0e31e735e0719d9279e11bb2d7b78dfc53/docs/media/fieldfleet-seed42-replay.webp)
+
+**[Watch the full 1080p replay (MP4)](https://raw.githubusercontent.com/SungHyunC/fieldfleet-scenarios/a0c29b0e31e735e0719d9279e11bb2d7b78dfc53/docs/media/fieldfleet-seed42-replay.mp4)**
+
 ```text
                              x east ->
                 | col 0    | col 1    | col 2    | col 3    |
